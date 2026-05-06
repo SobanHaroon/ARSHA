@@ -1,0 +1,122 @@
+:root{
+    --primary:var(#37517e)
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.nav-bar{
+    background-color: #37517e;
+}
+.head{
+    font-size:  3.5rem;
+    color: white;
+}
+.para{
+    font-size: x-large;
+    color: rgb(27, 27, 70);
+}
+.m-image{
+    animation: move 1.5s linear infinite alternate-reverse ;
+}
+
+@keyframes move {
+    from{
+        transform: translateY(0px);
+    }to{
+        transform: translateY(-20px );
+    }
+    
+}
+
+
+.brand{
+    filter:  grayscale(100%);
+    transition: all 0.5s;
+}
+.brand:hover{
+    filter: grayscale(0%);
+    
+}
+.gray{
+    height: 2px;
+    background-color: lightgrey;
+    left: 45%;
+border-radius: 10px;
+width: 10%;
+position: absolute;
+}
+.blue{
+    height: 3px;
+    width: 50%;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+ul{
+    list-style: none;
+}
+.pro{
+    color: var(--primary);
+    font-weight: bold;
+}
+.x-text{
+    color: var(--primary);
+}
+.f-f{
+    background-color: #37517e;
+    background: linear-gradient(rgba(40, 58, 90, 0.9), rgba(40, 58, 90, 0.9)), url(https://bootstrapmade.com/demo/templates/Arsha/assets/img/cta-bg.jpg) fixed center center;
+    color: white;
+}
+.r-r{
+    align-items: center;
+}
+.b-b{
+    border: 1px solid white;
+}
+.img-parent {
+    transition: all 0.5s;
+    overflow: hidden;
+}
+.gallery :hover img {
+    scale: 0.5rem;
+}
+.h-1{
+    color: #37517e;
+}
+.t-t{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 2rem;
+    margin-top: 3rem;
+}
+.d-d{
+    width: 50%;
+    margin: auto;
+    
+}
+.s-s{
+    color: #37517e;
+}
+.h23,.h63{
+    padding-left: 1rem;
+    color: #37517e;
+    
+}
+
+i{
+    color: lightskyblue;
+    padding-left: 1rem;
+}
+@media only screen and (max-width: 768px) {
+    .m-image{
+        animation-play-state: paused;
+    }
+}
